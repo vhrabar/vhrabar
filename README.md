@@ -6,6 +6,7 @@
   <img src="https://img.shields.io/badge/C++-343a40?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Rust-343a40?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/CUDA-343a40?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA" />
+  <img src="https://img.shields.io/badge/ROCm-343a40?style=flat-square&logo=amd&logoColor=white" alt="ROCm" />
   <img src="https://img.shields.io/badge/PyTorch-343a40?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/OpenCV-343a40?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
   <img src="https://img.shields.io/badge/Linux-343a40?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
