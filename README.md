@@ -21,3 +21,8 @@
   <a href="https://aur.archlinux.org/account/vhrabar0"><img src="https://img.shields.io/badge/AUR-343a40?style=for-the-badge&logo=archlinux&logoColor=white" alt="AUR" /></a>&nbsp;
   <a href="https://plugins.jetbrains.com/vendor/vhrabar"><img src="https://img.shields.io/badge/JetBrains-343a40?style=for-the-badge&logo=jetbrains&logoColor=white" alt="JettBains" /></a>&nbsp;
 </p>
+
+<p align="center">
+  <a href="https://arxiv.org/a/hrabar_v_1.html"><img src="https://img.shields.io/badge/arXiv-343a40?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv" /></a>&nbsp;
+  
+</p>
