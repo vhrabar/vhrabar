@@ -14,7 +14,6 @@
 <p align="center">
   <a href="https://www.kaggle.com/vhrabar"><img src="https://img.shields.io/badge/Kaggle-343a40?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>&nbsp;
   <a href="https://huggingface.co/vhrabar"><img src="https://img.shields.io/badge/HuggingFace-343a40?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face" /></a>&nbsp;
-  <br>
   <a href="https://pypi.org/user/vhrabar/"><img src="https://img.shields.io/badge/PyPi-343a40?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPi" /></a>&nbsp;
   <a href="https://launchpad.net/~vhrabar"><img src="https://img.shields.io/badge/Launchpad-343a40?style=for-the-badge&logo=canonical&logoColor=white" alt="Launchpad" /></a>&nbsp;
   <a href="https://copr.fedorainfracloud.org/coprs/vhrabar/"><img src="https://img.shields.io/badge/Copr-343a40?style=for-the-badge&logo=fedora&logoColor=white" alt="Fedora Copr" /></a>&nbsp;
