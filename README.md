@@ -23,5 +23,6 @@
 
 <p align="center">
   <a href="https://arxiv.org/a/0009-0007-5201-3822.html"><img src="https://img.shields.io/badge/arXiv-343a40?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv" /></a>&nbsp;
-  
+  <a href="https://orcid.org/0009-0007-5201-3822"><img src="https://img.shields.io/badge/ORCID-343a40?style=for-the-badge&logo=ORCID&logoColor=white" alt="ORCID" /></a>&nbsp;
+  <a href="https://scholar.google.com/citations?user=kF4PozQAAAAJ"><img src="https://img.shields.io/badge/scholar-343a40?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Google Scholar" /></a>&nbsp;
 </p>
